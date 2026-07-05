@@ -1,0 +1,106 @@
+Mamaputonline built with Chatgpt
+
+1.0                            FIRST PROMPT
+Create a responsive sticky header section for an online Nigerian takeaway restaurant called MamaPutOnline. It should have the following;
+- Logo on the top left
+- Navigation links: Products, Services, Customer Service, Contact Us
+- Search bar on the top right
+- green theme with professional styling
+- Mobile responsive
+- Sticky navigation
+- Clean and modern UI.
+1.1                             VIBE ENGINEER
+1.1.1 Added border-bottom to create a clear separation between the header and the hero section
+1.1.2 increased font weight for better visibility and more beautiful.
+1.1.3 added hover effect to the search box.
+1.1.4 added white background color and padding to the search box for better visibility and user experience
+
+2.0                              SECOND PROMPT
+ Create a hero section for MamaPutOnline, it should occupy at least 30% of page height and 100% width.Split into two equal columns,left side should display a steaming Nigerian dish image, right side should display a strong marketing headline. Include a CTA button saying "Order Now". Use dark green and gold branding and make it fully responsive.
+2.1                              VIBE ENGINEER
+2.1.1 Changed background to #035403 for uniformity.
+2.1.2 Made the hero section mobile-friendly by adjusting the grid layout to a single column on smaller screens, ensuring that the content remains accessible and visually appealing
+2.1.3 added hero image, adjusted the width to 90% for more visual responses
+2.1.4 added 2rem border radius to hero image
+2.1.5 added padding to hero image
+3.0                                 THIRD PROMPT
+Create the main section for MamaPutOnline, left side should contain a sidebar navigation, sidebar should list food categories, right side should contain product card rows, there should be at least 3 rows, each row should contain at least 4 product cards. Make it all screen size responsive. Use dark green and gold branding.
+3.1                                 VIBE ENGINEER
+3.1.1 added and styled images
+3.1.2 Adjusted the background color
+3.1.3 Changed from product cards to delicacies cards    
+3.1.4 Changed categories font colors for uniformity                 
+4.0                                 FOURTH PROMPT
+Create professional me product cards for this MamaPutOnline. Help me display food image.then create another section display special offer display food name, display quantity, display original price,display discount percentage, display discounted price. remember to include an Add To Cart button, use dark green and gold branding.Include hover effects and make the cards responsive.
+
+4.1.0                               VIBE ENGINEER
+
+4.1.1 styled the h2 element within the special-offer section to have a distinct color and padding, making it stand out as a header for the special offers section.
+djusted color and spacing for better readability and visual appeal, ensuring that the special offers are highlighted effectively.
+4.1.2 adjust image height and object fit for better visual appealing.
+4.1.3 added media queries to adjust the layout of the special cards section for different screen sizes, ensuring that the cards are displayed in a grid format on larger screens while maintaining a single-column layout on smaller devices for better readability and user experience.
+
+5.0                                  FIFTH PROMPTS
+
+Now create a professional and fully responsive Customer Service section for MamaPutOnline.
+what I want includes;
+* Add a section title called "Customer Service".
+* Include a short introductory paragraph explaining how customers can get assistance with orders, deliveries, payments and general inquiries.
+* Create four customer service cards arranged neatly in a responsive grid layout.
+* The cards should represent:
+  * Fast Delivery 🚚
+  * Order Tracking 📍
+  * Refund Support 🔄
+  * 24/7 Support 🎧
+* Each card should contain an emoji, a heading and a brief description.
+* Use the dark green and gold branding of MamaPutOnline.
+* Add subtle hover effects to improve user experience.
+* Ensure the cards have equal spacing, proper alignment and consistent sizing.
+* Make the layout fully responsive for mobile, tablet, laptop and large screens.
+* On large screens display the cards in a row.
+* On smaller screens allow the cards to stack neatly.
+* Use semantic HTML and include comments throughout the code.
+* Keep the design clean, professional and user friendly. Thank you
+
+5.1.0                                   VIBE ENGINEER
+5.1.1 Changed section background color changed to alighn with other section colors
+5.1.2 Adjusted text colors
+5.1.3 Changed h2 of customer service color for all round uniformity text color
+5.1.4 Added border around customer service cards for visual appeal
+
+6.0                                       SIXTH PROMPTS
+Create a professional and fully responsive Contact Us section for MamaPutOnline, an online Nigerian takeaway restaurant. The requirements includes;
+ A section title called "Contact Us".
+ Include a short introductory paragraph inviting customers to reach out with questions, feedback, special meal requests, or business inquiries.
+Create a two-column layout on desktop screens.
+The left column should display contact information including:
+
+ Phone Number 📞
+ Email Address 📧
+ Business Location 📍
+ WhatsApp Support 💬
+ The right column should contain a contact form with:
+
+  * Full Name field
+  * Email Address field
+  * Phone Number field
+  * Message textarea
+  * Send Message button
+Use meaningful placeholders to guide users on what to enter, also apply the MamaPutOnline brand colors using dark green and gold accents, include hover and focus states for better user experience. Ensure the design is clean, modern, and visually balanced, make the section fully responsive for mobile, tablet, laptop, and large screens. On smaller screens, stack the contact information above the contact form, And lastly use semantic HTML and include comments throughout the code.
+
+6.1.0                                  VIBE ENGINEER
+6.1.1 Added border around form
+6.1.2 Added border around Get In Touch card
+
+
+
+7.0                                     SEVENTH PROMPTS
+Beautiful, now help me build a professional and fully responsive footer section for MamaPutOnline.
+here are the requirements: the footer should match the dark green and gold branding used throughout the website, include the MamaPutOnline logo or brand name, include a short description about the business., add social media links with appropriate emojis or icons (Facebook, Instagram, X/Twitter, WhatsApp, TikTok),  include contact information such as phone number, email address and delivery location, add a copyright section at the bottom,ensure the footer is clean, modern and visually balanced, add hover effects where appropriate, don't ake the footer fully responsive for mobile, tablet, laptop and large screens, remember to keep using proper HTML comments and semantic elements.
+
+7.1.0                                    VIBE ENINEER
+7.1.1 Added border bottom to align more with the header border for more beautification.
+7.1.2 Changed the color of MamaPutOnline logo to further align with header logo.
+7.1.3 Adjusted the margin top from 60px to 2rem.
+
+

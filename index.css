@@ -1,0 +1,1038 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    background:#035403;
+
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* =========================
+   HEADER SECTION
+========================= */
+
+/*Added border-bottom to create a clear separation between the header and the hero section, enhancing visual hierarchy and user experience.*/
+
+.navbar{
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+    border-bottom: 1.5px solid #e6c200;
+
+}
+
+/* Logo */
+
+.logo{
+
+    font-size:2rem;
+    font-weight:bold;
+    color:white;
+}
+
+.logo span{
+
+    color:#ffd700;
+}
+
+/* Navigation */
+
+.nav-links{
+
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+/* increased font weight for better visibility */
+.nav-links a{
+
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:.3s;
+    
+}
+
+.nav-links a:hover{
+
+    color:#ffd700;
+}
+
+/* Search Box */
+
+.search-box{
+
+    display:flex;
+    gap:10px;
+}
+
+/* added background color and padding to the search box for better visibility and user experience */
+
+.search-box input{
+
+    padding:10px 15px;
+
+    border:none;
+
+    border-radius:6px;
+
+    outline:none;
+    background-color: aliceblue;
+}
+
+.search-box button{
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:6px;
+
+    background:#ffd700;
+
+    font-weight:bold;
+
+    cursor:pointer;
+}
+/* added hover effect */
+.search-box button:hover{
+    background:#e6c200;
+    transition: 0.2s ease-in-out;
+}
+/* Mobile Icon */
+
+.menu-icon{
+
+    display:none;
+
+    color:white;
+
+    font-size:2rem;
+
+    cursor:pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+
+@media(max-width:980px){
+
+    .nav-links{
+
+        display:none;
+    }
+
+    .search-box{
+
+        display:none;
+    }
+
+    .menu-icon{
+
+        display:block;
+    }
+}
+
+/* =========================
+   HERO SECTION*********Made the hero section mobile-friendly by adjusting the grid layout to a single column on smaller screens, ensuring that the content remains accessible and visually appealing.********
+========================= */
+
+.hero{
+
+    width:100%;
+
+    min-height:50vh;
+
+    display:grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 0.5rem;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#035403;
+
+}
+
+
+
+
+
+/* Left Side */
+
+.hero-image{
+
+    flex:1;
+}
+
+.hero-image img{
+
+    width:90%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    padding: 1.5rem;
+
+    border-radius: 2rem;
+
+}
+
+/* Right Side */
+
+.hero-content{
+
+    flex:1;
+
+    padding:60px;
+
+    background:#035403;
+
+    color:white;
+}
+
+.hero-content h1{
+
+   
+    font-size:2rem;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+}
+
+.hero-content p{
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+}
+
+/* CTA Button */
+
+.hero-btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#d4af37;
+
+    color:#000;
+
+    padding:15px 35px;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.hero-btn:hover{
+
+    transform:translateY(-3px);
+
+    background:#f0c64d;
+}
+
+/*==========================
+Responsiveness for Hero section
+===========================*/
+
+@media  (min-width:980px){
+
+    .hero{
+        grid-template-columns: 1fr 1fr;
+
+        grid-template-rows: auto;
+    }
+
+    .hero-content h1{
+
+ font-size:4rem;
+    }
+
+}
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+.main-section{
+
+    display:flex;
+
+    gap:30px;
+
+    padding:60px 8%;
+}
+
+/* Sidebar */
+
+.sidebar{
+
+    width:100px;
+
+    padding:20px;
+
+    border: 1px solid rgba(218, 165, 32, 0.2);
+
+    border-radius:12px;
+
+    height:fit-content;
+
+    position:sticky;
+
+    top:120px;
+}
+
+.sidebar h3{
+
+    font-size: 15px;
+
+    color:#d4af37;
+
+    margin-bottom:25px;
+    font-weight: bold;
+}
+
+.sidebar ul{
+
+    list-style:none;
+}
+
+.sidebar li{
+
+    margin-bottom:15px;
+}
+
+.sidebar a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.sidebar a:hover{
+
+    color:#d4af37;
+}
+
+/* Product Area */
+
+.delicacies-area{
+
+    flex:1;
+}
+
+.delicacies-area section{
+
+    margin-bottom:60px;
+}
+
+.delicacies-area h2{
+
+    color:#d4af37;
+
+    margin-bottom:20px;
+}
+
+/* Product Grid */
+
+.delicacies-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat( 1fr, 1fr, 1fr, 1fr);
+
+    grid-row: auto;
+
+    gap:20px;
+}
+
+
+/* delicacies cards*/
+
+.delicacies-card{
+
+    height:250px;
+
+    background:white;
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-weight:bold;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+@media(min-width:768px){
+
+.delicacies-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2, 1fr);
+
+    gap:20px;
+} 
+
+.sidebar{
+
+    width:250px;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    height:fit-content;
+
+    position:sticky;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 0.2rem;
+}
+
+.sidebar a{
+    font-size: 20px;
+
+}
+
+.sidebar h3{
+
+    font-size: 25px;
+}
+
+}
+
+@media(min-width:1200px){
+    .delicacies-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4, 1fr);
+
+    gap:20px;
+}
+}
+/* =========================
+   SPECIAL CARDS
+========================= */
+
+/*styled the h2 element within the special-offer section to have a distinct color and padding, making it stand out as a header for the special offers section.*/
+
+.special-offer h2{
+    color: #c29b22;
+    padding: 2rem;
+
+}
+.special-card{
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+    padding: 1rem;
+
+}
+
+.special-card:hover{
+
+    transform:translateY(-8px);
+}
+
+/*adjust image height and object fit for better visual appealing*/
+
+.special-card img{
+
+    width:100%;
+
+    height: 300px;
+
+    object-fit: fill;
+}
+ /* adjusted color and spacing for better readability and visual appeal, ensuring that the special offers are highlighted effectively.*/
+.special-info h3{
+
+    color:#ffd700;
+
+    margin-bottom:10px;
+}
+
+.special-info p{
+
+    margin-bottom:8px;
+}
+
+.old-price{
+
+    text-decoration:line-through;
+
+    color:#999;
+}
+
+.discount{
+
+    color:red;
+
+    font-weight:bold;
+}
+
+.new-price{
+
+    color:#eae6e6;
+
+    font-size:1.2rem;
+
+    font-weight:bold;
+}
+
+/* Button */
+
+.special-info button{
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:12px;
+
+    border:none;
+
+    background:#d4af37;
+
+    color:black;
+
+    font-weight:bold;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.special-info button:hover{
+
+    background:#c29b22;
+}
+
+/*added media queries to adjust the layout of the special cards section for different screen sizes, ensuring that the cards are displayed in a grid format on larger screens while maintaining a single-column layout on smaller devices for better readability and user experience.*/
+
+@media(min-width:768px){
+
+    .special-grid{
+
+    display: grid;
+
+    gap: 1rem;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    grid-row: auto;
+}
+
+.special-card img{
+
+    height: 300px;
+
+    object-fit:fill;
+}
+    
+}
+
+@media(min-width:1200px){
+    
+    .special-grid{
+
+    display: grid;
+
+    gap: 1rem;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    grid-row: auto;
+}
+}
+
+/* =========================
+   CUSTOMER SERVICE
+========================= */
+
+/* changed the background color*/
+
+.customer-service{
+    padding:80px 8%;
+    background:whit;
+}
+
+.section-title{
+    text-align:center;
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+/* changed text color*/
+
+.section-title h2{
+    font-size:2.5rem;
+    color:#daa520;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#f4f0f0;
+    line-height:1.8;
+}
+
+/* Grid Layout */
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+}
+
+/* Cards */
+
+/* added border around the cards for visual appeal*/
+
+.service-card{
+    padding:35px 25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    border: 1px solid rgba(218, 165, 32, 0.3);
+    transition:all .3s ease;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+}
+
+.emoji{
+    display:block;
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.service-card h3{
+    color:#edebeb;
+    margin-bottom:15px;
+    font-size:1.2rem;
+}
+
+.service-card p{
+    color:#f2efef;
+    line-height:1.7;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width:992px){
+
+    .customer-service{
+        padding:70px 6%;
+    }
+
+    .section-title h2{
+        font-size:2.2rem;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:768px){
+
+    .customer-service{
+        padding:60px 5%;
+    }
+
+    .section-title h2{
+        font-size:2rem;
+    }
+
+    .service-grid{
+        grid-template-columns:1fr;
+    }
+
+    .service-card{
+        padding:30px 20px;
+    }
+}
+
+/* =========================
+   LARGE SCREENS
+========================= */
+
+@media (min-width:1400px){
+
+    .service-grid{
+        grid-template-columns:repeat(4, 1fr);
+    }
+
+    .service-card{
+        padding:40px 30px;
+    }
+}
+
+/* =========================
+   CONTACT US SECTION
+========================= */
+
+.contact{
+    padding:80px 8%;
+}
+
+.contact-header{
+    text-align:center;
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.contact-header h2{
+    font-size:2.5rem;
+    color:#daa520;
+    margin-bottom:15px;
+}
+
+.contact-header p{
+    color:#f7f5f5;
+    line-height:1.8;
+}
+
+/* Layout */
+
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+    gap:40px;
+    align-items:start;
+}
+
+/* Contact Information */
+
+.contact-info{
+    color:white;
+    padding:35px;
+    border: 1px solid gold;
+    border-radius: 15px;
+}
+
+.contact-info h3{
+    margin-bottom:25px;
+    color:#d4af37;
+}
+
+.info-box{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.info-box span{
+    font-size:1.5rem;
+}
+
+/* Contact Form */
+
+.contact-form{
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    border: 1px solid goldenrod;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid goldenrod;
+
+    border-radius:10px;
+
+    font-size:1rem;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    border-color:#d4af37;
+}
+
+.contact-form button{
+
+    background:#d4af37;
+
+    color:#000;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.contact-form button:hover{
+
+    background:#c49f2c;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:992px){
+
+    .contact-container{
+
+        grid-template-columns:1fr;
+    }
+
+    .contact-info{
+
+        text-align:center;
+    }
+
+    .info-box{
+
+        justify-content:center;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .contact{
+
+        padding:60px 5%;
+    }
+
+    .contact-header h2{
+
+        font-size:2rem;
+    }
+
+    .contact-info,
+    .contact-form{
+
+        padding:25px;
+    }
+}
+
+/* =========================
+   LARGE SCREENS
+========================= */
+
+@media(min-width:1400px){
+
+    .contact-container{
+
+        max-width:1400px;
+
+        margin:auto;
+    }
+}
+
+/* =========================
+   FOOTER SECTION
+========================= */
+
+.footer{
+
+
+
+    border-top: #e6c200 1.5px solid;
+
+    color:white;
+
+    margin-top:2rem;
+
+    bottom:0;
+}
+
+/* Footer Container */
+
+.footer-container{
+
+    max-width:1400px;
+
+
+    margin: 1rem 2rem;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+
+    gap:3rem;
+}
+
+/* Logo */
+
+.footer-logo{
+
+    font-size:2rem;
+
+    margin-bottom:15px;
+}
+
+.footer-logo span{
+
+    color:#ffd700;
+}
+
+/* Headings */
+
+.footer-box h3{
+
+    color:#d4af37;
+
+    margin-bottom:20px;
+}
+
+/* Text */
+
+.footer-box p{
+
+    line-height:1.8;
+
+    color:#e8e8e8;
+
+    margin-bottom:10px;
+}
+
+/* Links */
+
+.footer-box ul{
+
+    list-style:none;
+}
+
+.footer-box ul li{
+
+    margin-bottom:12px;
+}
+
+.footer-box a{
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:.3s;
+}
+
+.footer-box a:hover{
+
+    color:#d4af37;
+
+    padding-left:5px;
+}
+
+/* Social Links */
+
+.social-links{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+}
+
+/* Copyright */
+
+.footer-bottom{
+
+    text-align:center;
+
+    padding:20px;
+
+    border-top:1px solid rgba(255,255,255,.2);
+
+
+}
+
+.footer-bottom p{
+
+    color:#f2f2f2;
+}
